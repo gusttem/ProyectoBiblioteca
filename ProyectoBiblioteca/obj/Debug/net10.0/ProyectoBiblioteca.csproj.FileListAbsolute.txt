@@ -1,0 +1,15 @@
+C:\Users\Santos Egusquiza\source\repos\ProyectoBiblioteca\ProyectoBiblioteca\obj\Debug\net10.0\ProyectoBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Santos Egusquiza\source\repos\ProyectoBiblioteca\ProyectoBiblioteca\obj\Debug\net10.0\ProyectoBiblioteca.AssemblyInfoInputs.cache
+C:\Users\Santos Egusquiza\source\repos\ProyectoBiblioteca\ProyectoBiblioteca\obj\Debug\net10.0\ProyectoBiblioteca.AssemblyInfo.cs
+C:\Users\Santos Egusquiza\source\repos\ProyectoBiblioteca\ProyectoBiblioteca\obj\Debug\net10.0\ProyectoBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\Santos Egusquiza\source\repos\ProyectoBiblioteca\ProyectoBiblioteca\obj\Debug\net10.0\ProyectoBiblioteca.sourcelink.json
+C:\Users\Santos Egusquiza\source\repos\ProyectoBiblioteca\ProyectoBiblioteca\bin\Debug\net10.0\ProyectoBiblioteca.exe
+C:\Users\Santos Egusquiza\source\repos\ProyectoBiblioteca\ProyectoBiblioteca\bin\Debug\net10.0\ProyectoBiblioteca.deps.json
+C:\Users\Santos Egusquiza\source\repos\ProyectoBiblioteca\ProyectoBiblioteca\bin\Debug\net10.0\ProyectoBiblioteca.runtimeconfig.json
+C:\Users\Santos Egusquiza\source\repos\ProyectoBiblioteca\ProyectoBiblioteca\bin\Debug\net10.0\ProyectoBiblioteca.dll
+C:\Users\Santos Egusquiza\source\repos\ProyectoBiblioteca\ProyectoBiblioteca\bin\Debug\net10.0\ProyectoBiblioteca.pdb
+C:\Users\Santos Egusquiza\source\repos\ProyectoBiblioteca\ProyectoBiblioteca\obj\Debug\net10.0\ProyectoBiblioteca.dll
+C:\Users\Santos Egusquiza\source\repos\ProyectoBiblioteca\ProyectoBiblioteca\obj\Debug\net10.0\refint\ProyectoBiblioteca.dll
+C:\Users\Santos Egusquiza\source\repos\ProyectoBiblioteca\ProyectoBiblioteca\obj\Debug\net10.0\ProyectoBiblioteca.pdb
+C:\Users\Santos Egusquiza\source\repos\ProyectoBiblioteca\ProyectoBiblioteca\obj\Debug\net10.0\ProyectoBiblioteca.genruntimeconfig.cache
+C:\Users\Santos Egusquiza\source\repos\ProyectoBiblioteca\ProyectoBiblioteca\obj\Debug\net10.0\ref\ProyectoBiblioteca.dll

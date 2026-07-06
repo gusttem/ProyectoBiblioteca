@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Santos Egusquiza\\source\\repos\\ProyectoBiblioteca\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{627528F7-0E2F-410E-84AC-35816E4932E4}|ProyectoBiblioteca\\ProyectoBiblioteca.csproj|c:\\users\\santos egusquiza\\source\\repos\\proyectobiblioteca\\proyectobiblioteca\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{627528F7-0E2F-410E-84AC-35816E4932E4}|ProyectoBiblioteca\\ProyectoBiblioteca.csproj|solutionrelative:proyectobiblioteca\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627528F7-0E2F-410E-84AC-35816E4932E4}|ProyectoBiblioteca\\ProyectoBiblioteca.csproj|c:\\users\\santos egusquiza\\source\\repos\\proyectobiblioteca\\proyectobiblioteca\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{627528F7-0E2F-410E-84AC-35816E4932E4}|ProyectoBiblioteca\\ProyectoBiblioteca.csproj|solutionrelative:proyectobiblioteca\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Libro.cs",
+              "DocumentMoniker": "C:\\Users\\Santos Egusquiza\\source\\repos\\ProyectoBiblioteca\\ProyectoBiblioteca\\Libro.cs",
+              "RelativeDocumentMoniker": "ProyectoBiblioteca\\Libro.cs",
+              "ToolTip": "C:\\Users\\Santos Egusquiza\\source\\repos\\ProyectoBiblioteca\\ProyectoBiblioteca\\Libro.cs",
+              "RelativeToolTip": "ProyectoBiblioteca\\Libro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T21:31:57.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Santos Egusquiza\\source\\repos\\ProyectoBiblioteca\\ProyectoBiblioteca\\Program.cs",
+              "RelativeDocumentMoniker": "ProyectoBiblioteca\\Program.cs",
+              "ToolTip": "C:\\Users\\Santos Egusquiza\\source\\repos\\ProyectoBiblioteca\\ProyectoBiblioteca\\Program.cs",
+              "RelativeToolTip": "ProyectoBiblioteca\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T21:31:29.648Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
